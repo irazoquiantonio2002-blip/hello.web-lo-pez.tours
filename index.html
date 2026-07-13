@@ -176,8 +176,8 @@
       <div class="about-text rev">
         <p class="eyebrow">Quiénes somos</p>
         <h2 class="heading">Comodidad y Confianza en Cada Kilómetro</h2>
-        <p>López Tours es un servicio de renta de vans con chofer con base en Corregidora, Querétaro. Contamos con una flotilla de unidades Volkswagen, Mercedes-Benz y Ford, listas para llevar a tu grupo a donde lo necesite: desde un evento en la ciudad hasta una escapada a la playa o la sierra.</p>
-        <p>Sabemos que cuando rentas una van no solo buscas asientos disponibles: buscas puntualidad, un chofer que conozca el camino y la tranquilidad de que tu grupo llegará cómodo. Eso es exactamente lo que ofrecemos en cada viaje.</p>
+        <p>López Tours es un servicio de renta de camionetas de turismo con chofer con base en Corregidora, Querétaro. Contamos con distintas capacidades: unidades de 14, 18 y 20 plazas, listas para llevar a tu grupo a donde lo necesite: desde un evento en la ciudad hasta una escapada a la playa o la sierra.</p>
+        <p>Sabemos que cuando rentas una camioneta no solo buscas asientos disponibles: buscas puntualidad, un chofer que conozca el camino y la tranquilidad de que tu grupo llegará cómodo. Eso es exactamente lo que ofrecemos en cada viaje.</p>
         <div class="about-stats">
           <div class="a-stat">
             <p class="a-stat-n" data-count="4" data-prefix="+" data-suffix=""></p>
@@ -185,7 +185,7 @@
           </div>
           <div class="a-stat">
             <p class="a-stat-n" data-count="3" data-prefix="" data-suffix=""></p>
-            <p class="a-stat-l">Marcas: VW, MB, Ford</p>
+            <p class="a-stat-l">Capacidades: 14, 18 y 20 plazas</p>
           </div>
           <div class="a-stat">
             <p class="a-stat-n" data-count="100" data-prefix="" data-suffix="%"></p>
@@ -544,21 +544,47 @@
                 <input class="fi" type="email" id="fem" name="email" placeholder="correo@ejemplo.com" autocomplete="email">
               </div>
             </div>
-            <div class="fg">
-              <label class="fl" for="fs">Tipo de servicio *</label>
-              <select class="fi" id="fs" name="tipo" required>
-                <option value="">Seleccione el tipo de servicio</option>
-                <option value="Boda o XV años">Boda o XV años</option>
-                <option value="Evento empresarial">Evento empresarial</option>
-                <option value="Tour o excursión">Tour o excursión</option>
-                <option value="Traslado (aeropuerto / hotel)">Traslado (aeropuerto / hotel)</option>
-                <option value="Grupo escolar">Grupo escolar</option>
-                <option value="Otro">Otro</option>
-              </select>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="fo">Lugar de salida *</label>
+                <input class="fi" type="text" id="fo" name="salida" placeholder="Ej. Corregidora, Qro." required>
+              </div>
+              <div class="fg">
+                <label class="fl" for="fd">Destino *</label>
+                <input class="fi" type="text" id="fd" name="destino" placeholder="¿A dónde viajan?" required>
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="ffs">Fecha de salida *</label>
+                <input class="fi" type="date" id="ffs" name="fecha_salida" required>
+              </div>
+              <div class="fg">
+                <label class="fl" for="ffr">Fecha de regreso</label>
+                <input class="fi" type="date" id="ffr" name="fecha_regreso">
+              </div>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="fh">Horario (salida y regreso) *</label>
+                <input class="fi" type="text" id="fh" name="horario" placeholder="Ej. Salida 7:00 am, regreso 9:00 pm" required>
+              </div>
+              <div class="fg">
+                <label class="fl" for="fs">Tipo de servicio *</label>
+                <select class="fi" id="fs" name="tipo" required>
+                  <option value="">Seleccione el tipo de servicio</option>
+                  <option value="Boda o XV años">Boda o XV años</option>
+                  <option value="Evento empresarial">Evento empresarial</option>
+                  <option value="Tour o excursión">Tour o excursión</option>
+                  <option value="Traslado (aeropuerto / hotel)">Traslado (aeropuerto / hotel)</option>
+                  <option value="Grupo escolar">Grupo escolar</option>
+                  <option value="Otro">Otro</option>
+                </select>
+              </div>
             </div>
             <div class="fg">
-              <label class="fl" for="fm">Cuéntanos tu plan *</label>
-              <textarea class="fi" id="fm" name="mensaje" rows="4" placeholder="Fecha, número de personas, origen y destino..." required></textarea>
+              <label class="fl" for="fm">Comentarios adicionales</label>
+              <textarea class="fi" id="fm" name="mensaje" rows="3" placeholder="Número de personas, equipaje u otro detalle que debamos saber..."></textarea>
             </div>
             <button type="submit" class="btn-submit">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">

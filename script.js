@@ -261,25 +261,41 @@ mob.querySelectorAll('a').forEach(function (a) {
    ═══════════════════════════════ */
 document.getElementById('cForm').addEventListener('submit', function (e) {
   e.preventDefault();
-  var nombre  = this.querySelector('#fn').value.trim();
-  var tel     = this.querySelector('#ft').value.trim();
-  var tipo    = this.querySelector('#fs').value;
-  var mensaje = this.querySelector('#fm').value.trim();
-  var empresa = this.querySelector('#fe').value.trim();
-  var email   = this.querySelector('#fem').value.trim();
+  var nombre   = this.querySelector('#fn').value.trim();
+  var tel      = this.querySelector('#ft').value.trim();
+  var salida   = this.querySelector('#fo').value.trim();
+  var destino  = this.querySelector('#fd').value.trim();
+  var fSalida  = this.querySelector('#ffs').value;
+  var fRegreso = this.querySelector('#ffr').value;
+  var horario  = this.querySelector('#fh').value.trim();
+  var tipo     = this.querySelector('#fs').value;
+  var mensaje  = this.querySelector('#fm').value.trim();
+  var empresa  = this.querySelector('#fe').value.trim();
+  var email    = this.querySelector('#fem').value.trim();
 
-  if (!nombre || !tel || !tipo || !mensaje) {
+  if (!nombre || !tel || !salida || !destino || !fSalida || !horario || !tipo) {
     this.querySelector('#fn').focus();
     return;
   }
 
+  function fmtDate (iso) {
+    if (!iso) return '';
+    var p = iso.split('-');
+    return p[2] + '/' + p[1] + '/' + p[0];
+  }
+
   var txt = '*Solicitud de Cotización — López Tours*\n\n';
-  txt += '• Nombre: '    + nombre  + '\n';
+  txt += '• Nombre: '           + nombre  + '\n';
   if (empresa) txt += '• Empresa: ' + empresa + '\n';
-  txt += '• Teléfono: '  + tel     + '\n';
+  txt += '• Teléfono: '         + tel      + '\n';
   if (email)   txt += '• Correo: '  + email   + '\n';
-  txt += '• Tipo de servicio: ' + tipo    + '\n';
-  txt += '• Plan del viaje: '      + mensaje;
+  txt += '• Lugar de salida: '  + salida   + '\n';
+  txt += '• Destino: '          + destino  + '\n';
+  txt += '• Fecha de salida: '  + fmtDate(fSalida) + '\n';
+  if (fRegreso) txt += '• Fecha de regreso: ' + fmtDate(fRegreso) + '\n';
+  txt += '• Horario: '          + horario  + '\n';
+  txt += '• Tipo de servicio: ' + tipo     + '\n';
+  if (mensaje) txt += '• Comentarios: ' + mensaje;
 
   window.open('https://wa.me/524423350112?text=' + encodeURIComponent(txt), '_blank');
 });
